@@ -1,0 +1,6 @@
+Stacer.pro.*
+dist/
+build/
+#*.AppImage
+.vscode
+Release/
